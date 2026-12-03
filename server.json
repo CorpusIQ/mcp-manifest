@@ -5,6 +5,13 @@
   "description": "One governed MCP endpoint for 40+ business systems. Read-only, source-cited answers.",
   "version": "1.0.3",
   "websiteUrl": "https://www.corpusiq.io",
+  "icons": [
+    {
+      "src": "https://www.corpusiq.io/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
   "repository": {
     "url": "https://github.com/CorpusIQ/mcp-manifest",
     "source": "github",
