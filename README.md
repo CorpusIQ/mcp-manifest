@@ -1,5 +1,7 @@
 # CorpusIQ MCP manifest
 
+[![Listed in ToolIndex](https://toolindex.org/badges/toolindex.svg)](https://toolindex.org/)
+
 Published manifest of record for the CorpusIQ MCP server, `io.corpusiq/multi-source-mcp`.
 
 This repository holds metadata only. The server source code is not public.
